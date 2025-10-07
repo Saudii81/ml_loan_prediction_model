@@ -127,8 +127,8 @@ Illustrates key metric scores across all models.
 
 Clone this repository:
 
-git clone https://github.com/<your-username>/Loan-Eligibility-ML.git
-cd Loan-Eligibility-ML
+git clone https://github.com/Saudii81/ml_loan_prediction_model/.git
+cd ml_loan_prediction_model
 
 
 Install dependencies:
