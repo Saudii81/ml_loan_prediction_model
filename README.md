@@ -1,11 +1,11 @@
 # ml_loan_prediction_model
-##🧠 Loan Eligibility Prediction Using Machine Learning
+## 🧠 Loan Eligibility Prediction Using Machine Learning
 
 This project applies machine learning algorithms to predict loan eligibility based on applicant financial and demographic data. The goal is to assist financial institutions in automating the loan approval process using data-driven models that ensure fairness, efficiency, and transparency.
 
-#📘 Table of Contents
+## 📘 Table of Contents
 
-Project Overview
+# Project Overview
 
 Dataset
 
